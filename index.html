@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lian's Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Personal Expense Tracker</h2>
+        
+        <div class="balance-box">
+            <h3>Total Balance: <span id="balance">₱0.00</span></h3>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="itemName" placeholder="What did you buy?">
+            <div class="row">
+                <input type="number" id="itemAmount" placeholder="Qty" value="1">
+                <input type="number" id="itemPrice" placeholder="Price per item">
+            </div>
+            <button onclick="addExpense()">Add Expense</button>
+        </div>
+
+        <ul id="itemList">
+            </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
